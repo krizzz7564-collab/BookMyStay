@@ -1,4 +1,4 @@
-package com.bookmystay.app;
+
 
 /**
  * UseCase1HotelBookingApp
